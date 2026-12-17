@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Grandma, I'm a data analyst: I read thousands of shopping receipts until the numbers confess why everyone suddenly bought soup on Tuesday."
+ENTRY = "Grandma, I'm a data analyst: I read thousands of receipts until the numbers confess why everyone bought soup on Tuesday."
 
 
 def main() -> None:
